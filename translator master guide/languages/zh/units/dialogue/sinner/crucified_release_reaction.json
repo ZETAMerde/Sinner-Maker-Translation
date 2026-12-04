@@ -16,7 +16,7 @@
       "lookup_english": "{{release_line}}",
       "spanish": "{{release_line}}",
       "chinese": "",
-      "translation": "",
+      "translation": "{{release_line}}",
       "style": "spoken",
       "casing_rule": "copy_english",
       "speaker": "{{npc_name}}",

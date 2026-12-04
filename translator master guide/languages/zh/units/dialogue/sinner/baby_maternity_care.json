@@ -16,7 +16,7 @@
       "lookup_english": "{{care_line}}",
       "spanish": "{{care_line}}",
       "chinese": "",
-      "translation": "",
+      "translation": "{{care_line}}",
       "style": "spoken",
       "casing_rule": "copy_english",
       "speaker": "{{caregiver_name}}",
